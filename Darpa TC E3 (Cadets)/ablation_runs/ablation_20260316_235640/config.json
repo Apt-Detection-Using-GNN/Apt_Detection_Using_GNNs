@@ -1,0 +1,20 @@
+{
+  "graphs_5m": "./gnn_graphs_v6",
+  "graphs_10m": "./gnn_graphs_v6_10m",
+  "seeds": [
+    42,
+    123,
+    999
+  ],
+  "epochs": 150,
+  "patience": 25,
+  "batch_size": 4,
+  "num_workers": 2,
+  "lr": 0.001,
+  "focal_gamma": 3.0,
+  "val_ratio": 0.15,
+  "test_ratio": 0.1,
+  "output_dir": "./ablation_runs",
+  "ioc_only": false,
+  "no_ioc_only": false
+}

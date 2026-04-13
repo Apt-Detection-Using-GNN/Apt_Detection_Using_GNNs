@@ -1,0 +1,87 @@
+{
+  "exp": "5m_with_ioc_seed999",
+  "no_ioc": false,
+  "seed": 999,
+  "test": {
+    "loss": 4.9065644523051885e-05,
+    "acc": 1.0,
+    "f1": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "auc": 1.0,
+    "confusion_matrix": [
+      [
+        228,
+        0
+      ],
+      [
+        0,
+        20
+      ]
+    ],
+    "threshold_used": 0.2,
+    "total_oom_skipped": 0
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.7108517013668687,
+      "val_f1": 0.15346534653465346,
+      "val_acc": 0.08310991957104558,
+      "val_auc": 0.7405206564799095,
+      "val_loss": 0.6967891371401961,
+      "val_precision": 0.08310991957104558,
+      "val_recall": 1.0,
+      "train_time_s": 0,
+      "val_time_s": 0
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.091976640834999,
+      "val_f1": 0.9122807017543859,
+      "val_acc": 0.9865951742627346,
+      "val_auc": 0.9041690247123185,
+      "val_loss": 0.40408300994868385,
+      "val_precision": 1.0,
+      "val_recall": 0.8387096774193549,
+      "train_time_s": 0,
+      "val_time_s": 0
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.457000467977757,
+      "val_f1": 0.9122807017543859,
+      "val_acc": 0.9865951742627346,
+      "val_auc": 0.9261460101867571,
+      "val_loss": 0.5984553143977789,
+      "val_precision": 1.0,
+      "val_recall": 0.8387096774193549,
+      "train_time_s": 0,
+      "val_time_s": 0
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.28241233805782734,
+      "val_f1": 0.9666666666666667,
+      "val_acc": 0.9946380697050938,
+      "val_auc": 0.9986794944350122,
+      "val_loss": 0.13716644872961212,
+      "val_precision": 1.0,
+      "val_recall": 0.9354838709677419,
+      "train_time_s": 0,
+      "val_time_s": 0
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.11407631713527011,
+      "val_f1": 0.9836065573770492,
+      "val_acc": 0.9973190348525469,
+      "val_auc": 0.9993397472175061,
+      "val_loss": 0.07332961485660622,
+      "val_precision": 1.0,
+      "val_recall": 0.967741935483871,
+      "train_time_s": 0,
+      "val_time_s": 0
+    }
+  ]
+}

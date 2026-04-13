@@ -1,0 +1,39 @@
+{
+  "exp": "5m_with_ioc_seed123",
+  "no_ioc": false,
+  "seed": 123,
+  "test": {
+    "loss": 1.0717260250298604e-05,
+    "acc": 1.0,
+    "f1": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "auc": 1.0,
+    "confusion_matrix": [
+      [
+        228,
+        0
+      ],
+      [
+        0,
+        20
+      ]
+    ],
+    "threshold_used": 0.15000000000000002,
+    "total_oom_skipped": 0
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.45248703651117,
+      "val_f1": 0.9122807017543859,
+      "val_acc": 0.9865951742627346,
+      "val_auc": 0.9703829466138465,
+      "val_loss": 0.7093159574466001,
+      "val_precision": 1.0,
+      "val_recall": 0.8387096774193549,
+      "train_time_s": 0,
+      "val_time_s": 0
+    }
+  ]
+}

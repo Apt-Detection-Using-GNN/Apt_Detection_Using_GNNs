@@ -1,0 +1,63 @@
+{
+  "exp": "5m_with_ioc_seed42",
+  "no_ioc": false,
+  "seed": 42,
+  "test": {
+    "loss": 0.01267856729006575,
+    "acc": 1.0,
+    "f1": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "auc": 1.0,
+    "confusion_matrix": [
+      [
+        228,
+        0
+      ],
+      [
+        0,
+        20
+      ]
+    ],
+    "threshold_used": 0.7500000000000001,
+    "total_oom_skipped": 1
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.4626741208745098,
+      "val_f1": 0.2948717948717949,
+      "val_acc": 0.7050938337801609,
+      "val_auc": 0.8203169213355971,
+      "val_loss": 1.0486706239620758,
+      "val_precision": 0.184,
+      "val_recall": 0.7419354838709677,
+      "train_time_s": 0,
+      "val_time_s": 0
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.1662629979658232,
+      "val_f1": 0.48695652173913045,
+      "val_acc": 0.8418230563002681,
+      "val_auc": 0.8934163365402754,
+      "val_loss": 0.5755651366045503,
+      "val_precision": 0.3333333333333333,
+      "val_recall": 0.9032258064516129,
+      "train_time_s": 0,
+      "val_time_s": 0
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.8942755879968278,
+      "val_f1": 0.704225352112676,
+      "val_acc": 0.9436997319034852,
+      "val_auc": 0.9349179400113187,
+      "val_loss": 0.49376165254251286,
+      "val_precision": 0.625,
+      "val_recall": 0.8064516129032258,
+      "train_time_s": 0,
+      "val_time_s": 0
+    }
+  ]
+}
